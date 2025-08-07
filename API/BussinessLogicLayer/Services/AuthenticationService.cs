@@ -165,7 +165,7 @@ public class AuthenticationService(IJWTService jwtService, IOptions<EmailSetting
             }
             else
             {
-                if (await HelperToSend(EmailId))
+                if (await HelperToSend(user))
                 {
                     result.Message = Messages.SUCCESS_FORGOT_PASSWORD;
                     result.Status = ResponseStatus.Success;
@@ -185,9 +185,21 @@ public class AuthenticationService(IJWTService jwtService, IOptions<EmailSetting
         return result;
     }
 
-    private async Task<bool> HelperToSend(string emailId)
+    private async Task<bool> HelperToSend(UserDTO user)
     {
-        string token = await GenerateResetToken(emailId);
+        TokenGenerationRequestDTO tokenDto = new()
+        {
+            UserId = user.UserId,
+            Email = user.UserEmail,
+            Purpose = "Reset Password",
+            Expiry = TimeSpan.FromHours(6),
+            AdditionalClaims = new Dictionary<string, string>
+            {
+                { "userName", user.UserName },
+                
+            }
+        };
+        string token = await _jwtService.GenerateJwtToken(tokenDto);
         if (string.IsNullOrEmpty(token))
         {
             return false; // Token generation failed
