@@ -22,6 +22,70 @@ public class JWTService(IOptions<JwtConfig> jwtConfig, IUnitOfWork unitOfWork) :
     private readonly IUnitOfWork _unitOfWork = unitOfWork;
 
     /// <summary>
+    /// Generates a secure JWT for any purpose (access, refresh, reset, etc.).
+    /// </summary>
+    public string GenerateJwtToken(TokenGenerationRequestDTO tokenMetaData)
+    {
+        ArgumentNullException.ThrowIfNull(tokenMetaData);
+        if (tokenMetaData.Expiry <= TimeSpan.Zero) throw new ArgumentException("Expiry must be positive.");
+        if (string.IsNullOrEmpty(tokenMetaData.Purpose)) throw new ArgumentException("Purpose claim is required.");
+
+        if (string.IsNullOrWhiteSpace(_jwtConfig.Key))
+            throw new InvalidOperationException(MessageHelper.GetErrorMessage(OperationType.NotFound, Constants.JWT_KEY));
+
+        SymmetricSecurityKey securityKey = new(Encoding.UTF8.GetBytes(_jwtConfig.Key ?? string.Empty));
+        SigningCredentials credentials = new(securityKey, SecurityAlgorithms.HmacSha256);
+
+        List<Claim> claims =
+        [
+            new Claim(JwtRegisteredClaimNames.Sub, tokenMetaData.UserId.ToString()),
+            new Claim(JwtRegisteredClaimNames.Email, tokenMetaData.Email ?? ""),
+            new Claim("purpose", tokenMetaData.Purpose),
+            new Claim(JwtRegisteredClaimNames.Iat, DateTimeOffset.Now.ToUnixTimeSeconds().ToString(), ClaimValueTypes.Integer64),
+            new Claim(JwtRegisteredClaimNames.Jti, Guid.NewGuid().ToString())
+        ];
+
+        // Add additional custom claims
+        if (tokenMetaData.AdditionalClaims != null)
+        {
+            foreach (KeyValuePair<string, string> pair in tokenMetaData.AdditionalClaims)
+            {
+                // Prevent overriding reserved claims
+                if (pair.Key != JwtRegisteredClaimNames.Sub &&
+                    pair.Key != JwtRegisteredClaimNames.Email &&
+                    pair.Key != "purpose" &&
+                    pair.Key != JwtRegisteredClaimNames.Iat &&
+                    pair.Key != JwtRegisteredClaimNames.Jti)
+                {
+                    claims.Add(new Claim(pair.Key, pair.Value));
+                }
+            }
+        }
+
+        DateTime notBefore = tokenMetaData.NotBefore ?? DateTime.Now;
+
+        JwtSecurityToken tokenDescriptor = new(
+            issuer: tokenMetaData.Issuer ?? _jwtConfig.Issuer,
+            audience: tokenMetaData.Audience ?? _jwtConfig.Audience,
+            claims: claims,
+            notBefore: notBefore,
+            expires: notBefore.Add(tokenMetaData.Expiry),
+            signingCredentials: credentials
+        );
+
+        string token;
+        try
+        {
+            token = new JwtSecurityTokenHandler().WriteToken(tokenDescriptor);
+        }
+        catch (Exception ex)
+        {
+            throw new InvalidOperationException("Failed to generate JWT token.", ex);
+        }
+
+        return token;
+    }
+    /// <summary>
     /// Generates a JWT access token for the specified user.
     /// </summary>
     /// <param name="user">The user data transfer object.</param>

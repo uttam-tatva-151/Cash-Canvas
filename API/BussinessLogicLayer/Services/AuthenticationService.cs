@@ -45,8 +45,22 @@ public class AuthenticationService(IJWTService jwtService, IOptions<EmailSetting
             {
                 if (BCrypt.Net.BCrypt.Verify(loginRequest.Password, user.HashPassword))
                 {
-                    user.AccessToken = _jwtService.GenerateAccessToken(user);
-                    result.Data = new LoginResponseDTO
+                    string createdAt = user.CreatedAt.ToString("dd MMM''yy");
+                    TokenGenerationRequestDTO tokenDto = new ()
+                        {
+                            UserId = user.UserId,
+                            Email = user.UserEmail,
+                            Purpose = "Login Access",
+                            Expiry = TimeSpan.FromMinutes(15), 
+                            AdditionalClaims = new Dictionary<string, string>
+                            {
+                                { "UserName", user.UserName },
+                                { "AccountCreatedOn", createdAt }
+                            }
+                        };
+
+                    user.AccessToken = _jwtService.GenerateJwtToken(tokenDto);
+                    result.Data = new ()
                     {
                         AccessToken = user.AccessToken,
                         UserId = user.UserId.ToString(),
@@ -127,11 +141,64 @@ public class AuthenticationService(IJWTService jwtService, IOptions<EmailSetting
         throw new NotImplementedException();
     }
 
-    public Task<ResponseResult<bool>> SendForgotPassLink(string email)
+     public async Task<ResponseResult<bool>> SendForgotPassLink(string EmailId)
     {
-        throw new NotImplementedException();
+        ResponseResult<bool> result = new();
+        try
+        {
+            UserDTO? user = await _unitOfWork.Users.GetFirstOrDefaultAsync(
+                                u => u.Email.ToLower() == EmailId.ToLower() && u.IsActive,
+                                u => new UserDTO
+                                {
+                                    UserId = u.UserId,
+                                    UserEmail = u.Email,
+                                    UserName = u.UserName,
+                                    HashPassword = u.HashPassword,
+                                    CreatedAt = u.CreatedAt
+                                }
+                            );
+            if (user == null)
+            {
+                result.Message = Messages.WARNING_EMAIL_NOT_FOUND;
+                result.Status = ResponseStatus.NotFound;
+                return result;
+            }
+            else
+            {
+                if (await HelperToSend(EmailId))
+                {
+                    result.Message = Messages.SUCCESS_FORGOT_PASSWORD;
+                    result.Status = ResponseStatus.Success;
+                }
+                else
+                {
+                    result.Message = Messages.ERROR_FORGOT_PASSWORD;
+                    result.Status = ResponseStatus.Error;
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            result.Message = ex.Message;
+            result.Status = ResponseStatus.Error;
+        }
+        return result;
     }
 
+    private async Task<bool> HelperToSend(string emailId)
+    {
+        string token = await GenerateResetToken(emailId);
+        if (string.IsNullOrEmpty(token))
+        {
+            return false; // Token generation failed
+        }
+
+        string resetLink = $"{_configuration["AppBaseUrl"]}/Authentication/ResetPassword?token={token}";
+        string emailBody = await GetEmailBodyAsync(Constants.FORGOT_PASSWORD_FILE);
+        emailBody = emailBody.Replace("{{reset_link}}", resetLink);
+        string subject = Constants.EMAIL_SUBJECT_FORGOT_PASSWORD;
+        return await SendEmailAsync(emailId, subject, emailBody);
+    }
 
     private async Task UpdateLastLoginAsync(Guid userId)
     {

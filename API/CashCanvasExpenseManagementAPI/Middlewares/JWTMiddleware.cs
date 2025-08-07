@@ -77,22 +77,15 @@ namespace CashCanvas.WebApi.Middlewares
     {
         public static Guid GetUserId(this ClaimsPrincipal user)
         {
-            if (user == null) throw new ArgumentNullException(nameof(user));
-            Claim? userIdClaim = user.FindFirst(ClaimTypes.NameIdentifier);
+            ArgumentNullException.ThrowIfNull(user);
+            Claim? userIdClaim = user.FindFirst(ClaimTypes.NameIdentifier)?? user.FindFirst("sub");
             return userIdClaim != null && Guid.TryParse(userIdClaim.Value, out Guid userId) ? userId : Guid.Empty;
         }
         public static string GetUserName(this ClaimsPrincipal user)
         {
-            if (user == null) throw new ArgumentNullException(nameof(user));
+            ArgumentNullException.ThrowIfNull(user);
             Claim? userNameClaim = user.FindFirst(ClaimTypes.Name);
             return userNameClaim?.Value ?? string.Empty;
-        }
-
-        public static string GetAccountCreatedOn(this ClaimsPrincipal user)
-        {
-            if (user == null) throw new ArgumentNullException(nameof(user));
-            Claim? createdOnClaim = user.FindFirst("AccountCreatedOn");
-            return createdOnClaim?.Value ?? string.Empty;
         }
     }
 }

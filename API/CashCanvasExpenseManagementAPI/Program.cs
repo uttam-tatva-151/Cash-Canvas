@@ -1,4 +1,5 @@
 using System.Text.Json.Serialization;
+using CashCanvas.Common.ServerCacheHandler;
 using CashCanvas.WebApi.Extensions;
 using CashCanvas.WebApi.Middlewares;
 
@@ -16,14 +17,16 @@ builder.Services.AddRepositories();
 builder.Services.AddServices();
 builder.Services.AddJwtAuthentication(builder.Configuration);
 builder.Services.AddSwaggerDocumentation();
-
+builder.Services.AddMemoryCache();
+builder.Services.AddSingleton<PasswordResetTokenBlacklist>();
 
 // Add CORS policy
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAngularDev",
         policy => policy
-            .WithOrigins("http://localhost:4200")
+            .WithOrigins("http://localhost:4200",
+            "https://pl7l265h-4200.inc1.devtunnels.ms")
             .AllowAnyHeader()
             .AllowAnyMethod()
             .AllowCredentials()  // only if you’re using cookies/auth

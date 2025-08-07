@@ -10,5 +10,5 @@ public interface IJWTService
     ClaimsPrincipal? GetPrincipalFromToken(string token, bool validateLifetime);
     Task<bool> ValidateRefreshTokenAsync(string refreshToken);
     Task<string> ValidateRefreshTokenAndGenerateAccessTokenAsync(string refreshToken);
-
+    string GenerateJwtToken(TokenGenerationRequestDTO tokenMetaData);
 }

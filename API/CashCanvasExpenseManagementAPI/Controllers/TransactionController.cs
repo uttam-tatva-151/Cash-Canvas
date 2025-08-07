@@ -1,6 +1,7 @@
 using CashCanvas.Common.ConstantHandler;
 using CashCanvas.Core.Beans;
 using CashCanvas.Core.Beans.Enums;
+using CashCanvas.Core.DTOs;
 using CashCanvas.Services.Interfaces;
 using CashCanvas.WebApi.Middlewares;
 using Microsoft.AspNetCore.Authorization;
@@ -9,9 +10,9 @@ using Microsoft.AspNetCore.SignalR;
 
 namespace CashCanvas.WebApi.Controllers;
 
+[Authorize]
 [ApiController]
 [Route("api/[controller]")]
-[Authorize]
 // public class TransactionController(ITransactionService transactionService, IHubContext<TransactionHub> hubContext) : ControllerBase
 public class TransactionController(ITransactionService transactionService) : ControllerBase
 {
@@ -19,76 +20,76 @@ public class TransactionController(ITransactionService transactionService) : Con
     // private readonly IHubContext<TransactionHub> _hubContext = hubContext;
 
     // GET: api/Transaction
-    // [HttpGet]
-    // public async Task<ActionResult<List<TransactionViewModel>>> GetTransactions()
-    // {
-    //     Guid userId = User.GetUserId();
-    //     if (userId == Guid.Empty)
-    //         return Unauthorized(new { message = "User not found." });
+    [HttpGet]
+    public async Task<ActionResult<List<TransactionDTO>>> GetTransactions()
+    {
+        Guid userId = User.GetUserId();
+        if (userId == Guid.Empty)
+            return Unauthorized(new { message = "User not found." });
 
-    //     List<TransactionViewModel> transactions = await _transactionService.GetTransactionListAsync(userId);
-    //     return Ok(transactions);
-    // }
+        List<TransactionDTO> transactions = await _transactionService.GetTransactionListAsync(userId);
+        return Ok(transactions);
+    }
 
     // GET: api/Transaction/categories
-    // [HttpGet("categories")]
-    // public async Task<ActionResult<List<CategoryViewModel>>> GetCategories()
-    // {
-    //     Guid userId = User.GetUserId();
-    //     if (userId == Guid.Empty)
-    //         return Unauthorized(new { message = "User not found." });
+    [HttpGet("categories")]
+    public async Task<ActionResult<List<CategoryDTO>>> GetCategories()
+    {
+        Guid userId = User.GetUserId();
+        if (userId == Guid.Empty)
+            return Unauthorized(new { message = "User not found." }); 
 
-    //     List<CategoryViewModel> categories = await _transactionService.GetCategoryListAsync(userId);
-    //     return Ok(categories);
-    // }
+        List<CategoryDTO> categories = await _transactionService.GetCategoryListAsync(userId);
+        return Ok(categories);
+    }
 
     // POST: api/Transaction
-    // [HttpPost]
-    // public async Task<ActionResult<ResponseResult<List<CategoryViewModel>>>> AddTransaction([FromBody] TransactionViewModel newTransaction)
-    // {
-    //     if (newTransaction == null)
-    //         return BadRequest(new { message = "Invalid transaction data." });
+    [HttpPost]
+    public async Task<ActionResult<ResponseResult<List<CategoryDTO>>>> AddTransaction([FromBody] TransactionDTO newTransaction)
+    {
+        if (newTransaction == null)
+            return BadRequest(new { message = "Invalid transaction data." });
 
-    //     newTransaction.UserId = User.GetUserId();
-    //     var response = await _transactionService.AddTransactionAsync(newTransaction);
+        newTransaction.UserId = User.GetUserId();
+        ResponseResult<List<CategoryDTO>> response = await _transactionService.AddTransactionAsync(newTransaction);
 
-    //     if (response.Status == ResponseStatus.Success)
-    //     {
-    //         // SignalR broadcast
-    //         await _hubContext.Clients.User(newTransaction.UserId.ToString()).SendAsync("TransactionAdded", newTransaction);
-    //     }
-    //     return Ok(response);
-    // }
+        // if (response.Status == ResponseStatus.Success)
+        // {
+        //     // SignalR broadcast
+        //     await _hubContext.Clients.User(newTransaction.UserId.ToString()).SendAsync("TransactionAdded", newTransaction);
+        // }
+        return Ok(response);
+    }
 
     // GET: api/Transaction/{id}
-    // [HttpGet("{id:guid}")]
-    // public async Task<ActionResult<TransactionViewModel>> GetTransaction(Guid id)
-    // {
-    //     if (id == Guid.Empty)
-    //         return BadRequest(new { message = "Invalid transaction id." });
+    [HttpGet("{id:guid}")]
+    public async Task<ActionResult<TransactionDTO>> GetTransaction(Guid id)
+    {
+        if (id == Guid.Empty)
+            return BadRequest(new { message = "Invalid transaction id." });
 
-    //     TransactionViewModel transaction = await _transactionService.GetTransactionByIdAsync(id);
-    //     if (transaction == null)
-    //         return NotFound(new { message = "Transaction not found." });
+        TransactionDTO transaction = await _transactionService.GetTransactionByIdAsync(id);
+        if (transaction == null)
+            return NotFound(new { message = "Transaction not found." });
 
-    //     return Ok(transaction);
-    // }
+        return Ok(transaction);
+    }
 
     // PUT: api/Transaction/{id}
-    // [HttpPut("{id:guid}")]
-    // public async Task<ActionResult<ResponseResult<bool>>> UpdateTransaction(Guid id, [FromBody] TransactionViewModel transaction)
-    // {
-    //     if (transaction == null || transaction.TransactionId == Guid.Empty || id != transaction.TransactionId)
-    //         return BadRequest(new { message = "Invalid transaction data." });
+    [HttpPut("{id:guid}")]
+    public async Task<ActionResult<ResponseResult<bool>>> UpdateTransaction(Guid id, [FromBody] TransactionDTO transaction)
+    {
+        if (transaction == null || transaction.TransactionId == Guid.Empty || id != transaction.TransactionId)
+            return BadRequest(new { message = "Invalid transaction data." });
 
-    //     var response = await _transactionService.UpdateTransactionAsync(transaction);
+        ResponseResult<bool> response = await _transactionService.UpdateTransactionAsync(transaction);
 
-    //     if (response.Status == ResponseStatus.Success)
-    //     {
-    //         await _hubContext.Clients.User(transaction.UserId.ToString()).SendAsync("TransactionUpdated", transaction);
-    //     }
-    //     return Ok(response);
-    // }
+        // if (response.Status == ResponseStatus.Success)
+        // {
+        //     await _hubContext.Clients.User(transaction.UserId.ToString()).SendAsync("TransactionUpdated", transaction);
+        // }
+        return Ok(response);
+    }
 
     // DELETE: api/Transaction/{id}
     [HttpDelete("{id:guid}")]
@@ -97,8 +98,7 @@ public class TransactionController(ITransactionService transactionService) : Con
         if (id == Guid.Empty)
             return BadRequest(new { message = "Invalid transaction id." });
 
-        // var response = await _transactionService.DeleteTransactionAsync(id);
-        ResponseResult<bool> response =new();
+        ResponseResult<bool> response = await _transactionService.DeleteTransactionAsync(id);
         if (response.Status == ResponseStatus.Success)
         {
             // await _hubContext.Clients.All.SendAsync("TransactionDeleted", id);
@@ -114,7 +114,7 @@ public class TransactionController(ITransactionService transactionService) : Con
     //     if (userId == Guid.Empty)
     //         return Unauthorized(new { message = "User not found." });
 
-    //     List<TransactionExportViewModel> transactions = await _transactionService.GetExortTransactionAsync(userId);
+    //     List<TransactionExportDTO> transactions = await _transactionService.GetExortTransactionAsync(userId);
     //     string partialView = DocumentConverter.RenderPartialViewToString(Constants.EXPORT_TRANSACTION_VIEW, transactions); // You should refactor this for API usage
     //     byte[] pdfArray = StringToPdfConverter.CreatePdf(partialView);
     //     string fileName = $"Transactions_{DateTime.Now:dd-MM-yy}.pdf";
@@ -129,8 +129,7 @@ public class TransactionController(ITransactionService transactionService) : Con
         if (userId == Guid.Empty)
             return Unauthorized(new { message = "User not found." });
 
-        // byte[] fileBytes = await _transactionService.ExportTransactionsToExcel(userId);
-        byte[] fileBytes = []; // Placeholder for actual implementation
+        byte[] fileBytes = await _transactionService.ExportTransactionsToExcel(userId);
         string fileName = $"Transactions_{DateTime.Now:dd-MM-yy}.xlsx";
         return File(fileBytes, Constants.EXCEL_CONTENT_TYPE, fileName);
     }
@@ -143,8 +142,7 @@ public class TransactionController(ITransactionService transactionService) : Con
         if (userId == Guid.Empty)
             return Unauthorized(new { message = "User not found." });
 
-        // byte[] fileBytes = await _transactionService.ExportTransactionsToCsv(userId);
-        byte[] fileBytes = [];
+        byte[] fileBytes = await _transactionService.ExportTransactionsToCsv(userId);
         string fileName = $"Transactions_{DateTime.Now:dd-MM-yy}.csv";
         return File(fileBytes, Constants.CSV_CONTENT_TYPE, fileName);
     }
