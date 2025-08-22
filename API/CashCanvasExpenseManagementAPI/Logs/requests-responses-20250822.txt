@@ -1,0 +1,1138 @@
+﻿╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 05:43:17.553 UTC
+║ Method    : POST
+║ Path      : /notificationHub/negotiate?negotiateVersion=1
+║ Headers   :
+      Accept: */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cache-Control: max-age=0
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 0
+      sec-ch-ua-platform: "Windows"
+      X-Requested-With: XMLHttpRequest
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      X-SignalR-User-Agent: Microsoft SignalR/9.0 (9.0.6; Unknown OS; Browser; Unknown Runtime Version)
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 05:43:18.959 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 05:43:27.028 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 05:43:27.048 UTC
+║ StatusCode : 400
+║ Headers    :
+      Content-Type: application/json; charset=utf-8
+║ Body       :
+{"error":"MissingDeviceFingerprint","message":"Device fingerprint header is required."}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 05:43:35.846 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 05:43:37.805 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 05:43:39.011 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 05:43:41.156 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 05:51:31.883 UTC
+║ Method    : GET
+║ Path      : /api/notifications
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 05:51:33.651 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 05:51:34.368 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 05:51:36.179 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 05:51:37.327 UTC
+║ Method    : GET
+║ Path      : /api/notifications
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 05:51:39.886 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 05:51:40.980 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 05:51:42.747 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:10:34.923 UTC
+║ Method    : PUT
+║ Path      : /api/budget/categories/1
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 91
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+{"categoryId":"1","budgetAmount":800,"userId":"uttam002","timestamp":"2025-08-19 13:11:17"}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:10:35.656 UTC
+║ Method    : GET
+║ Path      : /api/notifications
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:10:38.485 UTC
+║ Method    : PATCH
+║ Path      : /api/notifications/mark-all-read
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 2
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+{}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:10:43.875 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:10:52.179 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:10:53.688 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:10:57.341 UTC
+║ Method    : GET
+║ Path      : /api/notifications
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:10:58.749 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:11:02.247 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:21:42.978 UTC
+║ Method    : POST
+║ Path      : /notificationHub/negotiate?negotiateVersion=1
+║ Headers   :
+      Accept: */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cache-Control: max-age=0
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 0
+      sec-ch-ua-platform: "Windows"
+      X-Requested-With: XMLHttpRequest
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      X-SignalR-User-Agent: Microsoft SignalR/9.0 (9.0.6; Unknown OS; Browser; Unknown Runtime Version)
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:21:44.158 UTC
+║ StatusCode : 400
+║ Headers    :
+      Content-Type: application/json; charset=utf-8
+║ Body       :
+{"error":"MissingDeviceFingerprint","message":"Device fingerprint header is required."}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:21:47.428 UTC
+║ Method    : GET
+║ Path      : /api/notifications
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:21:49.770 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:21:52.177 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:21:55.680 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:21:57.509 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:21:59.946 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:26:29.103 UTC
+║ Method    : POST
+║ Path      : /notificationHub/negotiate?negotiateVersion=1
+║ Headers   :
+      Accept: */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cache-Control: max-age=0
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 0
+      sec-ch-ua-platform: "Windows"
+      X-Requested-With: XMLHttpRequest
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      X-SignalR-User-Agent: Microsoft SignalR/9.0 (9.0.6; Unknown OS; Browser; Unknown Runtime Version)
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:26:30.112 UTC
+║ StatusCode : 400
+║ Headers    :
+      Content-Type: application/json; charset=utf-8
+║ Body       :
+{"error":"MissingDeviceFingerprint","message":"Device fingerprint header is required."}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:26:30.759 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:26:32.784 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:26:33.726 UTC
+║ Method    : GET
+║ Path      : /api/notifications
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:26:34.621 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:26:37.724 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:26:38.609 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:26:39.546 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:26:41.520 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:27:13.247 UTC
+║ Method    : POST
+║ Path      : /notificationHub/negotiate?negotiateVersion=1
+║ Headers   :
+      Accept: */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cache-Control: max-age=0
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 0
+      sec-ch-ua-platform: "Windows"
+      X-Requested-With: XMLHttpRequest
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      X-SignalR-User-Agent: Microsoft SignalR/9.0 (9.0.6; Unknown OS; Browser; Unknown Runtime Version)
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:27:14.077 UTC
+║ StatusCode : 400
+║ Headers    :
+      Content-Type: application/json; charset=utf-8
+║ Body       :
+{"error":"MissingDeviceFingerprint","message":"Device fingerprint header is required."}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:27:16.870 UTC
+║ Method    : GET
+║ Path      : /api/notifications
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:27:19.539 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:27:20.882 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:27:23.336 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:27:24.607 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:27:27.009 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:50:52.971 UTC
+║ Method    : POST
+║ Path      : /notificationHub/negotiate?negotiateVersion=1
+║ Headers   :
+      Accept: */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cache-Control: max-age=0
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 0
+      sec-ch-ua-platform: "Windows"
+      X-Requested-With: XMLHttpRequest
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      X-SignalR-User-Agent: Microsoft SignalR/9.0 (9.0.6; Unknown OS; Browser; Unknown Runtime Version)
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:50:54.549 UTC
+║ StatusCode : 400
+║ Headers    :
+      Content-Type: application/json; charset=utf-8
+║ Body       :
+{"error":"MissingDeviceFingerprint","message":"Device fingerprint header is required."}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:50:57.561 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:51:00.602 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:51:02.154 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:51:04.434 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-22 06:51:05.773 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-22 06:51:08.313 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+

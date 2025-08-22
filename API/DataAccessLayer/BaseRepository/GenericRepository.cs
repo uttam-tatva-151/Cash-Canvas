@@ -1,4 +1,5 @@
 using System.Linq.Expressions;
+using CashCanvas.Core.Beans;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Query;
 
@@ -75,6 +76,53 @@ namespace CashCanvas.Data.BaseRepository
             if (asNoTracking) query = query.AsNoTracking();
             if (include != null) query = include(query);
             return await query.Where(predicate).ToListAsync();
+        }
+
+        public async Task<List<TEntity>> GetFilteredAsync<TEntity>(
+        Expression<Func<TEntity, bool>> baseFilter,
+        PaginationDetails pagination,
+        Func<IQueryable<TEntity>, IQueryable<TEntity>>? include = null,
+        Func<IQueryable<TEntity>, IQueryable<TEntity>>? sort = null,
+        Expression<Func<TEntity, bool>>? deletedFilter = null,
+        Expression<Func<TEntity, DateTime>>? modifiedAtSelector = null,
+        Expression<Func<TEntity, bool>>? continuedSelector = null
+            ) where TEntity : class
+        {
+            IQueryable<TEntity> query = _context.Set<TEntity>().AsNoTracking();
+
+            if (include != null)
+                query = include(query);
+
+            // TIME FILTERING and SEARCH TERM should be handled in baseFilter by the caller
+            if (baseFilter != null)
+                query = query.Where(baseFilter);
+                
+            // SORTING
+            if (sort != null)
+                query = sort(query);
+
+            // TOTAL RECORDS
+            if (continuedSelector != null)
+                pagination.TotalRecords = await query.Where(continuedSelector).CountAsync();
+
+            // PAGINATION
+            int skip = ((int)pagination.PageNumber - 1) * (int)pagination.PageSize;
+            IQueryable<TEntity> filteredNonDeleted = continuedSelector != null
+                ? query.Where(continuedSelector).Skip(skip).Take((int)pagination.PageSize)
+                : query.Skip(skip).Take((int)pagination.PageSize);
+
+            IQueryable<TEntity>? filteredDeleted = null;
+            if (deletedFilter != null && modifiedAtSelector != null)
+            {
+                DateTime thirtyDaysAgo = DateTime.UtcNow.AddDays(-30);
+                filteredDeleted = query.Where(deletedFilter)
+                    .Where(e => modifiedAtSelector.Compile()(e) >= thirtyDaysAgo);
+            }
+
+            List<TEntity> nonDeleted = await filteredNonDeleted.ToListAsync();
+            List<TEntity> deleted = filteredDeleted != null ? await filteredDeleted.ToListAsync() : new List<TEntity>();
+
+            return [..nonDeleted, ..deleted];
         }
         // Utility methods
         public virtual async Task<int> CountAsync(Expression<Func<T, bool>>? predicate = null)

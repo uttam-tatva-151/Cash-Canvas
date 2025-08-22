@@ -1,10 +1,12 @@
-namespace CashCanvas.Core.Beans.Enums;
-
-public enum WarningOperationType
+namespace CashCanvas.Core.Beans.Enums
 {
-    InvalidInput,
-    AlreadyExists,
-    DeleteConfirmation,
-    NothingSelected,
-    UnsavedChanges// remain to add message
+    public enum WarningOperationType
+    {
+        InvalidInput,
+        AlreadyExists,
+        DeleteConfirmation,
+        NothingSelected,
+        UnsavedChanges// remain to add message
+    }
 }
+

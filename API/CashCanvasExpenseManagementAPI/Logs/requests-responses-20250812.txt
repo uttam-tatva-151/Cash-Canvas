@@ -1,0 +1,200 @@
+﻿╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-12 12:27:53.290 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:5028
+      Referer: http://localhost:5028/swagger/index.html
+      Content-Length: 83
+      sec-ch-ua-platform: "Windows"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-origin
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+{
+  "email": "user@example.com",
+  "password": "stringst",
+  "isRememberMe": true
+}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-12 12:42:07.310 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:5028
+      Referer: http://localhost:5028/swagger/index.html
+      Content-Length: 83
+      sec-ch-ua-platform: "Windows"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-origin
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+{
+  "email": "user@example.com",
+  "password": "stringst",
+  "isRememberMe": true
+}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-12 12:42:13.163 UTC
+║ StatusCode : 400
+║ Headers    :
+      Content-Type: application/json; charset=utf-8
+║ Body       :
+{"error":"MissingDeviceFingerprint","message":"Device fingerprint header is required."}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-12 12:43:14.750 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-12 12:43:16.653 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-12 12:47:58.195 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:5028
+      Referer: http://localhost:5028/swagger/index.html
+      Content-Length: 83
+      sec-ch-ua-platform: "Windows"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-origin
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+{
+  "email": "user@example.com",
+  "password": "stringst",
+  "isRememberMe": true
+}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-12 12:48:14.672 UTC
+║ StatusCode : 400
+║ Headers    :
+      Content-Type: application/json; charset=utf-8
+║ Body       :
+{"error":"MissingDeviceFingerprint","message":"Device fingerprint header is required."}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-12 12:52:07.594 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:5028
+      Referer: http://localhost:5028/swagger/index.html
+      Content-Length: 83
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-origin
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+{
+  "email": "user@example.com",
+  "password": "stringst",
+  "isRememberMe": true
+}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-12 12:52:11.743 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: application/json; charset=utf-8
+║ Body       :
+{"status":"NotFound","message":"Email not found.","data":null,"errors":null}
+╚═══════════════════════════════════════════════════════╝
+

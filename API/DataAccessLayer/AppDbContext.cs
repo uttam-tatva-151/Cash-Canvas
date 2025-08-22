@@ -1,5 +1,6 @@
 using CashCanvas.Core.Beans.Enums;
 using CashCanvas.Core.Entities;
+using CashCanvas.Data.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace CashCanvas.Data;
@@ -628,7 +629,7 @@ public class AppDbContext : DbContext
                     CategoryId = catId,
                     Amount = 100 + i,
                     TransactionType = (i % 2 == 0) ? "Expense" : "Income",
-                    PaymentMethod = PaymentMethod.UPI,
+                    PaymentMethod = PaymentMethod.UPI.ToString(),
                     Description = $"Transaction {i}",
                     TransactionDate = baseTime.AddDays(i),
                     CreatedAt = baseTime,
@@ -643,9 +644,9 @@ public class AppDbContext : DbContext
                     Title = $"Bill {i}",
                     Amount = 500 + i,
                     DueDate = baseTime.AddDays(i),
-                    Frequency = BillFrequency.Monthly,
+                    Frequency = BillFrequency.Monthly.ToString(),
                     ReminderDay = 2,
-                    PaymentMethod = PaymentMethod.Card,
+                    PaymentMethod = PaymentMethod.Card.ToString(),
                     CreatedAt = baseTime,
                     IsContinued = true
                 });
@@ -657,8 +658,8 @@ public class AppDbContext : DbContext
                     UserId = user.UserId,
                     AmountPaid = 100 + i,
                     PaymentDate = baseTime.AddMinutes(i),
-                    PaymentMethod = PaymentMethod.Card,
-                    Status = PaymentStatus.Complete,
+                    PaymentMethod = PaymentMethod.Card.ToString(),
+                    Status = PaymentStatus.Complete.ToString(),
                     CreatedAt = baseTime,
                     IsContinued = true
                 });
@@ -669,7 +670,7 @@ public class AppDbContext : DbContext
                     UserId = user.UserId,
                     CategoryId = catId,
                     Amount = 1000 + i * 10,
-                    Period = BudgetPeriod.Monthly,
+                    Period = BudgetPeriod.Monthly.ToString(),
                     StartDate = baseTime,
                     CreatedAt = baseTime,
                     IsContinued = true

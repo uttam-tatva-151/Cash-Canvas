@@ -40,6 +40,7 @@ namespace CashCanvas.Common.ConstantHandler
         public const string COOKIE_NAME = "Cookie name";
         public const string SESSION_KEY = "Cookie key";
         public const string JWT_KEY = "JWT key";
+        public const string JWE_KEY_NOT_SET = "JWT encrypting key (EncryptingCredentialsKey) is not set.";
         #endregion
 
         #region Transaction Types

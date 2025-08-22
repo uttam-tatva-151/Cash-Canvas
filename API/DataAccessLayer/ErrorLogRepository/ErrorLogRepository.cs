@@ -13,7 +13,7 @@ public class ErrorLogRepository(NpgsqlDataSource dataSource) : IErrorLogReposito
         try
         {
 
-            await using var connection = await _dataSource.OpenConnectionAsync();
+            await using NpgsqlConnection connection = await _dataSource.OpenConnectionAsync();
             // NpgsqlConnection npgsqlConn = (NpgsqlConnection)connection;
             using NpgsqlCommand cmd = new("SELECT upsert_error_log(@in_log)", connection);
             NpgsqlParameter param = cmd.Parameters.AddWithValue("in_log", errorLog);

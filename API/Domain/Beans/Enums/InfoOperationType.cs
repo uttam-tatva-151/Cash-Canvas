@@ -1,7 +1,9 @@
-namespace CashCanvas.Core.Beans.Enums;
-
-public enum InfoOperationType
+namespace CashCanvas.Core.Beans.Enums
 {
-    Loading,                 
-    NoRecordsFound  
+    public enum InfoOperationType
+    {
+        Loading,                 
+        NoRecordsFound  
+    }
 }
+

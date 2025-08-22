@@ -1,12 +1,20 @@
-namespace CashCanvas.Core.DTOs;
-
-public class LoginResponseDTO
+namespace CashCanvas.Core.DTOs
 {
-    public string AccessToken { get; set; } = string.Empty; 
-    public string RefreshToken { get; set; } = string.Empty; 
-    public DateTime AccessTokenExpiry { get; set; } 
-    public DateTime RefreshTokenExpiry { get; set; } 
-    public string UserId { get; set; } = string.Empty;
-    public string UserName { get; set; } = string.Empty; 
-    public string Email { get; set; } = string.Empty;
+    public class LoginResponseDTO
+    {
+        public string AccessToken { get; set; } = string.Empty;
+        public string RefreshToken { get; set; } = string.Empty;
+        public DateTime AccessTokenExpiry { get; set; }
+        public DateTime RefreshTokenExpiry { get; set; }
+
+        public UserDetailsDTO UserDetails { get; set; } = new();
+
+        public class UserDetailsDTO
+        {
+            public string UserId { get; set; } = string.Empty;
+            public string UserName { get; set; } = string.Empty;
+            public string Email { get; set; } = string.Empty;
+            public string AccountCreatedOn { get; set; } = string.Empty;
+        }
+    }
 }

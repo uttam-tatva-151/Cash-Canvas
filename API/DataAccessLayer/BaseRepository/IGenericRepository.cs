@@ -1,4 +1,5 @@
 using System.Linq.Expressions;
+using CashCanvas.Core.Beans;
 using Microsoft.EntityFrameworkCore.Query;
 
 namespace CashCanvas.Data.BaseRepository;
@@ -43,6 +44,17 @@ public interface IGenericRepository<T> where T : class
             Expression<Func<T, bool>> predicate,
             Func<IQueryable<T>, IIncludableQueryable<T, object>>? include = null,
             bool asNoTracking = true);       
+
+
+    Task<List<TEntity>> GetFilteredAsync<TEntity>(
+        Expression<Func<TEntity, bool>> baseFilter,
+        PaginationDetails pagination,
+        Func<IQueryable<TEntity>, IQueryable<TEntity>>? include = null,
+        Func<IQueryable<TEntity>, IQueryable<TEntity>>? sort = null,
+        Expression<Func<TEntity, bool>>? deletedFilter = null,
+        Expression<Func<TEntity, DateTime>>? modifiedAtSelector = null,
+        Expression<Func<TEntity, bool>>? continuedSelector = null
+    ) where TEntity : class;
 
     // --- Utility methods ---
     Task<int> CountAsync(Expression<Func<T, bool>>? predicate = null); // Count results

@@ -3,6 +3,7 @@ using CashCanvas.Core.Beans;
 using CashCanvas.Core.Beans.Enums;
 using CashCanvas.Core.DTOs;
 using CashCanvas.Services.Interfaces;
+using CashCanvas.WebApi.Attributes;
 using CashCanvas.WebApi.Middlewares;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
@@ -11,6 +12,7 @@ using Microsoft.AspNetCore.SignalR;
 namespace CashCanvas.WebApi.Controllers;
 
 [Authorize]
+// [TypeFilter(typeof(AesProtectionAttribute))]
 [ApiController]
 [Route("api/[controller]")]
 // public class TransactionController(ITransactionService transactionService, IHubContext<TransactionHub> hubContext) : ControllerBase
@@ -29,18 +31,6 @@ public class TransactionController(ITransactionService transactionService) : Con
 
         List<TransactionDTO> transactions = await _transactionService.GetTransactionListAsync(userId);
         return Ok(transactions);
-    }
-
-    // GET: api/Transaction/categories
-    [HttpGet("categories")]
-    public async Task<ActionResult<List<CategoryDTO>>> GetCategories()
-    {
-        Guid userId = User.GetUserId();
-        if (userId == Guid.Empty)
-            return Unauthorized(new { message = "User not found." }); 
-
-        List<CategoryDTO> categories = await _transactionService.GetCategoryListAsync(userId);
-        return Ok(categories);
     }
 
     // POST: api/Transaction
@@ -63,7 +53,7 @@ public class TransactionController(ITransactionService transactionService) : Con
 
     // GET: api/Transaction/{id}
     [HttpGet("{id:guid}")]
-    public async Task<ActionResult<TransactionDTO>> GetTransaction(Guid id)
+    public async Task<ActionResult<TransactionDTO>> GetTransactionById(Guid id)
     {
         if (id == Guid.Empty)
             return BadRequest(new { message = "Invalid transaction id." });
@@ -173,8 +163,8 @@ public class TransactionController(ITransactionService transactionService) : Con
         if (!System.IO.File.Exists(filePath))
             return NotFound(new { message = "Template file not found." });
 
-        var bytes = System.IO.File.ReadAllBytes(filePath);
-        var fileName = "TransactionTemplate.csv";
+        byte[]? bytes = System.IO.File.ReadAllBytes(filePath);
+        string fileName = "TransactionTemplate.csv";
         return File(bytes, Constants.CSV_CONTENT_TYPE, fileName);
     }
 }

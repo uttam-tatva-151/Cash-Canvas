@@ -2,15 +2,10 @@ using Microsoft.Extensions.Caching.Memory;
 
 namespace CashCanvas.Common.ServerCacheHandler;
 
-public class PasswordResetTokenBlacklist
+public class PasswordResetTokenBlacklist(IMemoryCache cache)
 {
-    private readonly IMemoryCache _cache;
+    private readonly IMemoryCache _cache = cache;
     private readonly TimeSpan _expiry = TimeSpan.FromHours(6);
-
-    public PasswordResetTokenBlacklist(IMemoryCache cache)
-    {
-        _cache = cache;
-    }
 
     public void Blacklist(string jti)
     {

@@ -1,6 +1,7 @@
 using CashCanvas.Core.Entities;
 using CashCanvas.Data.BaseRepository;
 using CashCanvas.Data.BillRepository;
+using CashCanvas.Data.Models;
 using CashCanvas.Data.UserRepository;
 
 namespace CashCanvas.Data.UnitOfWork

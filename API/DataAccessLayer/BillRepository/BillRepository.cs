@@ -1,6 +1,7 @@
 using CashCanvas.Core.Beans;
 using CashCanvas.Core.Beans.Enums;
 using CashCanvas.Core.Entities;
+using CashCanvas.Data.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace CashCanvas.Data.BillRepository;

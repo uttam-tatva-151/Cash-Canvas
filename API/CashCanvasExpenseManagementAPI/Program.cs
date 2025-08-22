@@ -1,4 +1,5 @@
 using System.Text.Json.Serialization;
+using AspNetCoreRateLimit;
 using CashCanvas.Common.ServerCacheHandler;
 using CashCanvas.WebApi.Extensions;
 using CashCanvas.WebApi.Middlewares;
@@ -9,6 +10,7 @@ builder.Services.AddControllers().AddJsonOptions(options =>
 {
     options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter());
 });
+
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddConfigurationBindings(builder.Configuration);
@@ -18,6 +20,11 @@ builder.Services.AddServices();
 builder.Services.AddJwtAuthentication(builder.Configuration);
 builder.Services.AddSwaggerDocumentation();
 builder.Services.AddMemoryCache();
+builder.Services.Configure<IpRateLimitOptions>(builder.Configuration.GetSection("IpRateLimiting"));
+builder.Services.Configure<IpRateLimitPolicies>(builder.Configuration.GetSection("IpRateLimitPolicies"));
+builder.Services.AddInMemoryRateLimiting();
+
+builder.Services.AddSingleton<IRateLimitConfiguration, RateLimitConfiguration>();
 builder.Services.AddSingleton<PasswordResetTokenBlacklist>();
 
 // Add CORS policy
@@ -43,8 +50,16 @@ if (app.Environment.IsDevelopment())
 }
 app.UseCors("AllowAngularDev");
 app.UseHttpsRedirection();
+app.UseIpRateLimiting();
+app.UseMiddleware<RequestResponseLoggingMiddleware>();
 app.UseMiddleware<JWTMiddleware>();
-
+app.UseMiddleware<SecurePayloadMiddleware>();
 app.MapControllers();
 
 app.Run();
+
+// if want to use AesProtectionAttribute globally for all controllers:
+// services.AddControllers(options =>
+// {
+//     options.Filters.Add<AesProtectionAttribute>();
+// });

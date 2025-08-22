@@ -49,6 +49,29 @@ namespace CashCanvas.WebApi.Extensions
                         Array.Empty<string>()
                     }
                 });
+                options.AddSecurityDefinition("Fingerprint", new OpenApiSecurityScheme
+                {
+                    Description = "Device/User Fingerprint Header. Example: X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b",
+                    Name = "X-Device-Fingerprint",
+                    In = ParameterLocation.Header,
+                    Type = SecuritySchemeType.ApiKey
+                });
+                options.AddSecurityRequirement(new OpenApiSecurityRequirement
+                {
+                    {
+                        new OpenApiSecurityScheme
+                        {
+                            Reference = new OpenApiReference
+                            {
+                                Type = ReferenceType.SecurityScheme,
+                                Id = "Fingerprint"
+                            },
+                            In = ParameterLocation.Header,
+                            Name = "X-Fingerprint"
+                        },
+                        Array.Empty<string>()
+                    }
+                });
             });
 
             return services;

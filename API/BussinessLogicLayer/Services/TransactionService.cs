@@ -13,6 +13,7 @@ using OfficeOpenXml.Style;
 using CsvHelper;
 using System.Globalization;
 using CashCanvas.Core.DTOs;
+using CashCanvas.Data.Models;
 
 /// <summary>
 /// Service class for managing transactions, including CRUD operations, export/import, and helper functions.
@@ -45,7 +46,7 @@ namespace CashCanvas.Services.Services
                         TransactionId = t.TransactionId,
                         Amount = t.Amount,
                         TransactionType = t.TransactionType,
-                        PaymentMethod = t.PaymentMethod,
+                        PaymentMethod = Enum.TryParse<PaymentMethod>(t.PaymentMethod, true, out PaymentMethod paymentMethod) ? paymentMethod : PaymentMethod.Unknown,
                         Description = t.Description ?? string.Empty,
                         CategoryId = t.CategoryId,
                         CategoryName = t.Category.CategoryName,
@@ -87,7 +88,7 @@ namespace CashCanvas.Services.Services
                     TransactionId = transaction.TransactionId,
                     Amount = transaction.Amount,
                     TransactionType = transaction.TransactionType,
-                    PaymentMethod = transaction.PaymentMethod,
+                    PaymentMethod = Enum.TryParse<PaymentMethod>(transaction.PaymentMethod, true, out PaymentMethod paymentMethod) ? paymentMethod : PaymentMethod.Unknown,
                     Description = transaction.Description ?? string.Empty,
                     CategoryId = transaction.CategoryId,
                     CategoryName = transaction.Category.CategoryName,
@@ -117,7 +118,7 @@ namespace CashCanvas.Services.Services
                     UserId = TransactionDTO.UserId,
                     Amount = TransactionDTO.Amount,
                     TransactionType = TransactionDTO.TransactionType,
-                    PaymentMethod = TransactionDTO.PaymentMethod,
+                    PaymentMethod = TransactionDTO.PaymentMethod.ToString(),
                     Description = TransactionDTO.Description,
                     CategoryId = TransactionDTO.CategoryId,
                     CreatedAt = DateTime.UtcNow,
@@ -304,7 +305,7 @@ namespace CashCanvas.Services.Services
                 }
                 transaction.Amount = TransactionDTO.Amount;
                 transaction.TransactionType = TransactionDTO.TransactionType;
-                transaction.PaymentMethod = TransactionDTO.PaymentMethod;
+                transaction.PaymentMethod = TransactionDTO.PaymentMethod.ToString();
                 transaction.Description = TransactionDTO.Description;
                 transaction.CategoryId = TransactionDTO.CategoryId;
                 transaction.IsContinued = TransactionDTO.IsContinued;
@@ -488,7 +489,7 @@ namespace CashCanvas.Services.Services
                     UserId = userId,
                     Amount = amount,
                     TransactionType = transactionType,
-                    PaymentMethod = paymentMethod,
+                    PaymentMethod = paymentMethod.ToString(),
                     Description = description,
                     CategoryId = category.CategoryId,
                     CreatedAt = DateTime.UtcNow,
@@ -551,7 +552,7 @@ namespace CashCanvas.Services.Services
                 UserId = userId,
                 Amount = amount,
                 TransactionType = transactionType,
-                PaymentMethod = paymentMethod,
+                PaymentMethod = paymentMethod.ToString(),
                 Description = description,
                 CategoryId = category.CategoryId,
                 CreatedAt = DateTime.UtcNow,

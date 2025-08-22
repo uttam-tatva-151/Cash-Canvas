@@ -1,41 +1,29 @@
-using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
+using System;
+using System.Collections.Generic;
+using CashCanvas.Core.Entities;
 
-namespace CashCanvas.Core.Entities
+namespace CashCanvas.Data.Models
 {
-    /// <summary>
-    /// Represents an extra reminder for a bill, set by a user.
-    /// </summary>
-    [Table("Reminders")]
-    public class Reminder
+    public partial class Reminder
     {
-        [Key]
         public Guid ReminderId { get; set; }
 
-        [Required]
         public Guid BillId { get; set; }
 
-        [Required]
         public Guid UserId { get; set; }
 
-        [Required]
         public DateTime ReminderDate { get; set; }
 
-        [StringLength(500)]
         public string? Notes { get; set; }
 
-        [Required]
         public DateTime CreatedAt { get; set; }
 
         public DateTime? ModifiedAt { get; set; }
 
-        [Required]
-        public bool IsContinued { get; set; } = true;
+        public bool IsContinued { get; set; }
 
-        [ForeignKey(nameof(UserId))]
-        public virtual User User { get; set; } = null!;
-
-        [ForeignKey(nameof(BillId))]
         public virtual Bill Bill { get; set; } = null!;
+
+        public virtual User User { get; set; } = null!;
     }
 }

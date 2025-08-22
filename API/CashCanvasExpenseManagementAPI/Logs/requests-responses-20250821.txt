@@ -1,0 +1,4013 @@
+﻿╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 06:12:40.441 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 06:12:45.321 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 06:12:45.591 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 06:15:19.376 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZcodEYAf77scnJzkOCmm+GeSux/2eZByuimsT+pgN/llBf49aakH9Fc1zGxTPpIGs=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 06:15:45.369 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 06:16:11.038 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Upgrade-Insecure-Requests: 1
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      sec-ch-ua-platform: "Windows"
+      Sec-Fetch-Site: none
+      Sec-Fetch-Mode: navigate
+      Sec-Fetch-User: ?1
+      Sec-Fetch-Dest: document
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 06:16:11.646 UTC
+║ StatusCode : 400
+║ Headers    :
+      Content-Type: application/json; charset=utf-8
+║ Body       :
+{"error":"MissingDeviceFingerprint","message":"Device fingerprint header is required."}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 06:16:12.569 UTC
+║ Method    : GET
+║ Path      : /favicon.ico
+║ Headers   :
+      Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Referer: http://localhost:5028/api/Authentication/validate-refresh-token
+      sec-ch-ua-platform: "Windows"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-origin
+      Sec-Fetch-Mode: no-cors
+      Sec-Fetch-Dest: image
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 06:16:13.365 UTC
+║ StatusCode : 400
+║ Headers    :
+      Content-Type: application/json; charset=utf-8
+║ Body       :
+{"error":"MissingDeviceFingerprint","message":"Device fingerprint header is required."}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 06:17:35.696 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZcodEYAf77scnJzkOCmm+GeSux/2eZByuimsT+pgN/llBf49aakH9Fc1zGxTPpIGs=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 06:17:39.110 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 06:17:44.803 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 06:17:45.666 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 06:18:36.180 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 06:18:37.590 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 06:19:52.981 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 06:19:54.078 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 06:41:56.629 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZjxKqsVIy03DmBLlTnVhH4kT11bWNdMehvX+uTYmvfz8Q7x+ZhGv+51r2ORQSExjI=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 06:41:59.139 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 07:47:30.051 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZjxKqsVIy03DmBLlTnVhH4kT11bWNdMehvX+uTYmvfz8Q7x+ZhGv+51r2ORQSExjI=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 07:47:30.207 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:05:29.447 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: b9366060ca76f5c6ce19f7dce2c0596d
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:05:29.466 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:05:48.953 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: b9366060ca76f5c6ce19f7dce2c0596d
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZ4CZ/x7rO/Lq3ygjvaid0FwWMLs3H9IIEq/DoxGUyKT/o0xRwOXu9N2dmv9lBfXbE=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:05:49.046 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:06:37.454 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: b9366060ca76f5c6ce19f7dce2c0596d
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZ4CZ/x7rO/Lq3ygjvaid0FwWMLs3H9IIEq/DoxGUyKT/o0xRwOXu9N2dmv9lBfXbE=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:06:37.472 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:07:31.593 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: b9366060ca76f5c6ce19f7dce2c0596d
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZ4CZ/x7rO/Lq3ygjvaid0FwWMLs3H9IIEq/DoxGUyKT/o0xRwOXu9N2dmv9lBfXbE=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:07:31.600 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:07:46.701 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: b9366060ca76f5c6ce19f7dce2c0596d
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZ4CZ/x7rO/Lq3ygjvaid0FwWMLs3H9IIEq/DoxGUyKT/o0xRwOXu9N2dmv9lBfXbE=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:07:46.721 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:08:40.939 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: b9366060ca76f5c6ce19f7dce2c0596d
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZ4CZ/x7rO/Lq3ygjvaid0FwWMLs3H9IIEq/DoxGUyKT/o0xRwOXu9N2dmv9lBfXbE=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:08:40.947 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:08:41.930 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: d83779808f4acc8a6d0d024619e327dd
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:08:41.943 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:22:16.382 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: d83779808f4acc8a6d0d024619e327dd
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsYTqoXS6k5vES4AOI9DeAUBH6MdX3ohkttexpZ/s/y+WL0D/Yolo3RnTrz91dhOyUY=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:22:17.927 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:34:03.725 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: d83779808f4acc8a6d0d024619e327dd
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:34:03.791 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:34:15.426 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: d83779808f4acc8a6d0d024619e327dd
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZh0MadMuwlcAPU6KnCwzwQPzih4oTkrYWrBcWCvx+8X4ZBQPtC0KHiU5AOzjc5fJY=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:34:15.554 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:34:26.080 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: d83779808f4acc8a6d0d024619e327dd
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZh0MadMuwlcAPU6KnCwzwQPzih4oTkrYWrBcWCvx+8X4ZBQPtC0KHiU5AOzjc5fJY=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:34:26.092 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:35:14.945 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:35:14.947 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:35:16.712 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:35:16.713 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:35:35.926 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:35:35.927 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:35:48.706 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsbeabYMOx6LYNPuX6vIpVCNMtmcocVmpAJfnG8UrOO13uyehuV2/78357F3icUASzU=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:35:48.709 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:36:14.139 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsbeabYMOx6LYNPuX6vIpVCNMtmcocVmpAJfnG8UrOO13uyehuV2/78357F3icUASzU=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:36:14.156 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:38:47.817 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:38:47.818 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:39:10.180 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsbnAkvTzW9nyQ49sSdXIwpWAPeSZBY6u9Aw2IpR0QSer0Q6HDf+IHRHEMg9P+6O2oQ=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:39:10.193 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:45:16.301 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:45:16.302 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:45:28.417 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZHV5vLFk7qGIBTC6om29njgPPwff3UEfa9SCDCm4MNBVyOQ7z15PGBh2VAv6lck2M=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:45:28.510 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:46:11.208 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:46:11.209 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:46:24.733 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:46:24.734 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:46:36.656 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZJS3zYJvI/ednKhEUmNdqGbawP4j/hNh9wTUWvgG7+IQnZz82ft1/BVIGk5jprgjs=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:46:36.661 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:46:59.768 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZJS3zYJvI/ednKhEUmNdqGbawP4j/hNh9wTUWvgG7+IQnZz82ft1/BVIGk5jprgjs=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:46:59.780 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:48:43.038 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:48:43.040 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:48:54.602 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZHV5vLFk7qGIBTC6om29njgPPwff3UEfa9SCDCm4MNBVyOQ7z15PGBh2VAv6lck2M=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:48:54.672 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:50:02.911 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZHV5vLFk7qGIBTC6om29njgPPwff3UEfa9SCDCm4MNBVyOQ7z15PGBh2VAv6lck2M=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:50:02.914 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 08:58:33.715 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 08:58:33.717 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:00:49.129 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:00:49.130 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:01:13.309 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:01:13.310 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:01:30.985 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsbsmCjW9F1SWiid5Oar/uJO/p6iNkCf9G7OgTorQxBLcA9m7NAXYYFqoUc1FUmBrHU=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:01:31.088 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:01:47.115 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsbsmCjW9F1SWiid5Oar/uJO/p6iNkCf9G7OgTorQxBLcA9m7NAXYYFqoUc1FUmBrHU=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:01:47.132 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:02:52.873 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsbsmCjW9F1SWiid5Oar/uJO/p6iNkCf9G7OgTorQxBLcA9m7NAXYYFqoUc1FUmBrHU=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:02:52.880 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:03:17.676 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:03:17.677 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:03:34.011 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:03:34.012 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:18:22.053 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:18:22.057 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:18:44.490 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsa3O8FuGzLWE/5JvTqEtXdwyiOdgJgt4K1XBh1GWm9Ke8r09OzKii8dSXpHbeyK2eg=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:18:44.569 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:19:52.213 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:19:52.215 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:20:03.124 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 128
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsYAVfNoS/jWI/bHiRGp7ZLjPnzWriCFewWO5ghmXfPF6ihKTPpmfJoEMEJQJfH6VQJ0h42h1hYVkQNcAgxXvYU6
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:20:03.133 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:20:24.478 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:20:24.479 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:20:34.164 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsaTNd34icoycCLkmjpymxbCR430Y7zbmAqR39Wxw2hWhxBgeujFCpYDp/36+PC69xA=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:20:34.169 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:32:03.697 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:32:03.699 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:32:43.361 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsb8VBLOO6yN3GQeh2humaYzordVXjOBXJXrxBQ0N5+5xTmVublzIaTgK32ZDsw/3Ek=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:32:43.434 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:40:09.366 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:40:09.368 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:40:50.776 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZ3Auin9vN5A6vTYYfCSm5QUBOFagPa/gzCbBVsTDboBSYjHqpXz+vvKNEAJ1yJ33s=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:40:50.827 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:47:27.969 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:47:27.971 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:48:10.883 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: text/plain
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsaTN7UCWbnbEdi47FgNQ2/KNCnuwhLlMtFj7e+ay/I9XSSf0xVusaOrdF+iD2evFdQ=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:48:10.909 UTC
+║ StatusCode : 415
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 256
+║ Body       :
+UpA+0IjEpcBzKOrpF/C1J4bALr6F6E0/4j4dSR50mgqdHHmvGazSrIj3W4T1FswDnihjJlJMOEnZ4EAh+ABdHqbnpMPqa52cG3PLBqsnhHFCRs9Tro3oeVLznReP9nd5GZhV/EuAGUsYYPwDWvTJ9vIleor2QZ+dkJQyHKHqv0rRKX39le4hh/8xnmgTauJZz4IRMie9agoR5x7ZT8bHSFkmdThKgNNgUJpZQxFlgd5AUuEMIMDVJCz4ntQ3k/sg
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:50:10.411 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:50:10.414 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:50:13.527 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:50:13.529 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:50:25.372 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: text/plain
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 128
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsba8BX10swXqqgt/0jneyqv3GFkGm1LUIJ085EQ776ZKDsziJmGpW4Qq0LYFXaVG3fClITIDqodDuCKpuNwvSIh
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:50:25.374 UTC
+║ StatusCode : 415
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 256
+║ Body       :
+UpA+0IjEpcBzKOrpF/C1J4bALr6F6E0/4j4dSR50mgqdHHmvGazSrIj3W4T1FswDnihjJlJMOEnZ4EAh+ABdHqbnpMPqa52cG3PLBqsnhHFCRs9Tro3oeVLznReP9nd5GZhV/EuAGUsYYPwDWvTJ9uBnZWj0NnxGPCSQDdq9mQcZHqHk037JFTU+evbk3KJTeZQBZe8pzAiCnlrTMZkoQVwQj2hXhKsVnVqrTlHUY25r0RSmIKNNHsLiCkyjN58g
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:53:34.628 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: text/plain
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsYJg3BjvCa0lKmdNGs5OGHUZWX3Zke7eZpDJYpsRzX7ouNKznaXKJK2M53XCxWx5Ek=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:53:34.657 UTC
+║ StatusCode : 415
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 256
+║ Body       :
+UpA+0IjEpcBzKOrpF/C1J4bALr6F6E0/4j4dSR50mgqdHHmvGazSrIj3W4T1FswDnihjJlJMOEnZ4EAh+ABdHqbnpMPqa52cG3PLBqsnhHFCRs9Tro3oeVLznReP9nd5GZhV/EuAGUsYYPwDWvTJ9hnTeKgZE37dP6RxB5wy6jBDzpX74bt3BKE42GNnWsx/hEYGxqjDHFtXhA2hlT4GxVylPE34k7vsUsGQer0SFzJWieFziqKpioiDuqMx1JzK
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 09:54:51.226 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: text/plain
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsYJg3BjvCa0lKmdNGs5OGHUZWX3Zke7eZpDJYpsRzX7ouNKznaXKJK2M53XCxWx5Ek=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 09:54:51.227 UTC
+║ StatusCode : 415
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 256
+║ Body       :
+UpA+0IjEpcBzKOrpF/C1J4bALr6F6E0/4j4dSR50mgqdHHmvGazSrIj3W4T1FswDnihjJlJMOEnZ4EAh+ABdHqbnpMPqa52cG3PLBqsnhHFCRs9Tro3oeVLznReP9nd5GZhV/EuAGUsYYPwDWvTJ9toqs7piltj0RpLl7LCYw83kA5Gk7FHlWCVU8jYT03++BfDWGUbyXdd9sVs1lQBZ6HDeOYdHDZ7yk4Z/4P6Jh/bBHb+n4Bz2uB5Dn/w+bBBp
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:10:37.615 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:10:37.618 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:10:56.869 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZHV5vLFk7qGIBTC6om29njgPPwff3UEfa9SCDCm4MNBVyOQ7z15PGBh2VAv6lck2M=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:10:56.918 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:15:06.875 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:15:06.877 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:16:03.050 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsYVujBcO97YlxrtlzisYJFSVeQAEgpu8Ojmg5ZjbDZ7f7jJzMlFw6NoaMS9vsXrkD0=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:16:03.110 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:16:35.759 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsYVujBcO97YlxrtlzisYJFSVeQAEgpu8Ojmg5ZjbDZ7f7jJzMlFw6NoaMS9vsXrkD0=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:16:35.762 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:35:45.549 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:35:45.551 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:36:27.648 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: f02af086f47273f6df21b2d741b8877e
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsYB3kmhPMk/BrwuFm56+TD2XLj76Y5ThIFsQAZQ2Q0kdO97NEJQTid2Jy25EiccXkU=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:36:27.716 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:36:56.733 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:36:56.735 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:37:25.756 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsbXYjaU/eDl5Q1AEDHZkD/UUy5PQsWqe6ADy3zqV3tEnWCbZCm4MeeXDO4UwQdF+wM=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:37:25.759 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:38:27.471 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsbXYjaU/eDl5Q1AEDHZkD/UUy5PQsWqe6ADy3zqV3tEnWCbZCm4MeeXDO4UwQdF+wM=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:38:27.476 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:40:01.088 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:40:01.090 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:40:17.743 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZHV5vLFk7qGIBTC6om29njgPPwff3UEfa9SCDCm4MNBVyOQ7z15PGBh2VAv6lck2M=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:40:17.747 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:40:50.297 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZHV5vLFk7qGIBTC6om29njgPPwff3UEfa9SCDCm4MNBVyOQ7z15PGBh2VAv6lck2M=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:40:50.300 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:42:45.054 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:42:45.055 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:45:06.814 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsawYg6tmGj3paZhUvt7hopHGQZXBIaoSkLvL14cQ5FwEF8aOZlZOxQHjSnhwmw96u4=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:45:08.631 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:46:06.966 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:46:07.038 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:46:20.771 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsaTN7UCWbnbEdi47FgNQ2/K231+eyXK+LFIkGXmu5lSFIlatv+JVuatrJCeGRy1pKM=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:46:20.806 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:56:15.832 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:56:15.834 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 10:56:41.341 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsY37zM8X/ALMiV+Ev5sGdpVvtI/N5Zq/e0IAl+1wEZFi/14MqtTc7FnjB80hDFPYpc=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 10:56:41.409 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 11:02:07.606 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 11:02:07.608 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 11:02:20.537 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZHV5vLFk7qGIBTC6om29nj3ND73vWXYb6bD2VhGNFuuxQrdi/dKFERSfAFGovxY94=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 11:02:20.609 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 11:02:54.379 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 11:02:54.380 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 11:03:22.927 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsaXPRhTl1h5+onGUbXQOZzmAd/QEzzWBoowKG9d27ylPpJiQK+1Sk3d03yGV+UF9YQ=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 11:03:22.932 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 11:05:29.191 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 11:05:29.192 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 11:05:38.614 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua-mobile: ?1
+      X-Encrypted-Request: true
+      X-Encrypt-Request: true
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsZHV5vLFk7qGIBTC6om29njgPPwff3UEfa9SCDCm4MNBVyOQ7z15PGBh2VAv6lck2M=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 11:05:38.617 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 11:29:54.441 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Windows"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua-mobile: ?0
+      X-Encrypted-Request: true
+      X-Encrypt-Request: true
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsbUDXH27fK1KeTqjJFrbUy3JJmMJElOyxBQ8QBLPHHgRx53bBgQXXHIcu7cSWP8wRU=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 11:29:54.501 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 11:30:06.283 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 108
+      sec-ch-ua-platform: "Android"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua-mobile: ?1
+      X-Encrypted-Request: true
+      X-Encrypt-Request: true
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+M8tX0mrJhh/P82BNfzcHEkHGSZgYNbWw0iyfgtvGmsbUDXH27fK1KeTqjJFrbUy3JJmMJElOyxBQ8QBLPHHgRx53bBgQXXHIcu7cSWP8wRU=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 11:30:06.290 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 108
+║ Body       :
+hrTI6FVGCbC7Vh9orz5BJOuL4yQNUqIVMljzxpYyqTxImYfb/osmLlaLWy8zHtHapiGvYQ5+gSOLIjSNRAAEEBywFOl6vOcdUrkQYiG/g6w=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 12:38:33.217 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Android"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?1
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 12:38:33.230 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 12:39:21.296 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 128
+      sec-ch-ua-platform: "Android"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua-mobile: ?1
+      X-Encrypted-Request: true
+      X-Encrypt-Request: true
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+FSNfLWu+N7NbGsatjlNalCbX06G2TQACKzeCzSf8KirnKPt4CRo1UCujQEXFo23EhvwxipeanRAb8xISgVrClQqcUZSFy/6lvMnH9ZEN/hD5RMCHXI2s0EOqC/e45FcD
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 12:39:21.756 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 128
+║ Body       :
+ct/sbAfl1VTcpe0u5KDiF1GrrIdBH1kJr/GQq7ccGNzCRAMm/xrl6+LL+OOH0XZK0lN4F21Qt9J84jt/dd3weEspFicVHr8TyQBnflhoynH8XxMhvjp0ViW3f79rXWM7
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 12:39:43.183 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 128
+      sec-ch-ua-platform: "Windows"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua-mobile: ?0
+      X-Encrypted-Request: true
+      X-Encrypt-Request: true
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+FSNfLWu+N7NbGsatjlNalCbX06G2TQACKzeCzSf8KirnKPt4CRo1UCujQEXFo23EhvwxipeanRAb8xISgVrClQqcUZSFy/6lvMnH9ZEN/hD5RMCHXI2s0EOqC/e45FcD
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 12:39:43.418 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 128
+║ Body       :
+ct/sbAfl1VTcpe0u5KDiF1GrrIdBH1kJr/GQq7ccGNzCRAMm/xrl6+LL+OOH0XZK0lN4F21Qt9J84jt/dd3weEspFicVHr8TyQBnflhoynH8XxMhvjp0ViW3f79rXWM7
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 12:39:47.227 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 128
+      sec-ch-ua-platform: "Windows"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua-mobile: ?0
+      X-Encrypted-Request: true
+      X-Encrypt-Request: true
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+FSNfLWu+N7NbGsatjlNalCbX06G2TQACKzeCzSf8KirnKPt4CRo1UCujQEXFo23EhvwxipeanRAb8xISgVrClQqcUZSFy/6lvMnH9ZEN/hD5RMCHXI2s0EOqC/e45FcD
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 12:39:47.536 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 128
+║ Body       :
+ct/sbAfl1VTcpe0u5KDiF1GrrIdBH1kJr/GQq7ccGNzCRAMm/xrl6+LL+OOH0XZK0lN4F21Qt9J84jt/dd3weEspFicVHr8TyQBnflhoynH8XxMhvjp0ViW3f79rXWM7
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 12:40:19.384 UTC
+║ Method    : POST
+║ Path      : /api/Authentication/login
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 128
+      sec-ch-ua-platform: "Windows"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      X-Device-Fingerprint: c4d1b90ab0b859d781bdeb75a6b323f5
+      sec-ch-ua-mobile: ?0
+      X-Encrypted-Request: true
+      X-Encrypt-Request: true
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+FSNfLWu+N7NbGsatjlNalGx7u9+mDCujODuSAcJRhIUZlH5KqKizRQBXHAKIChCFjEmFYNf7/WEu+GX/7PU7KbmzNkxfknSAeycMN9t62xbkvATUSW5K1Y/vpT8DgFTm
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 12:40:19.826 UTC
+║ StatusCode : 200
+║ Headers    :
+      Content-Type: text/plain
+      Content-Length: 2668
+║ Body       :
+3q9PxJm3Tf4G2LloGrV+bHBdggyZ99Ft1tMKQTi0aIg5r2yBkiU6Vf2BuIhhGLWFZm38GeK048Z+BZaBt3phWAIVSc1UOfrEJ45TWK96KgcWD9vgFNzzaX6DL4CULrDOh5J9w7UrbUFTqNWt/D621mwJe5ay5HViiNleR3/1TcusXFMaQI7ni0it66j6b/1qJIdH3NCIXxp98kV4mdmLusXad5sEMjrRIz87Wmjda+y4Ppp17yEo4mFVC+XgR7I3S3ZNYT3mLreHGmqE1f9chqKU6Fn0rx1nHOBfLt3wAggwFlMoHRD4wAyB8GrKAYM5olFIlz+RC4LaYPD8PI/OGIvs3GzB+lWVML/C16OEDlIjjo7lVD77UYbCVs65Yn+47SRu/0goAFPOZSvOX5rGt5aMmSpJsu2k8Xtbi2TdHt2Padi9mWcdVyMNSaeTJDgTPzjm4ApgtNPVXcrwS7ZOyjRSG56E1n1TCPKXcZMIwLI6u+IY4oexIQMa92cLQqFhGr6kq24pNZ/8kNu49KNMPqPjiRN9AeRjln/4zoCbdDdhzenS/Mn0yGjPDdnq2b0URnnuxbaqlUcX+9pcFiTddM8txO4i7vpVw9H/OJuM3zdkAgN/RREFgbMt3biyvjnfJSv2nhr8VU722U23sHj1i21mpjsbtV8Wnt3+KXfRtluqr7d9n7h+VvPxDXVHz3zY+TDX7/xu4b7ra4WiaEOpmenzQE9MUklvEA382tai0diL8CPq0UyoTGhSZaSSfvjTF8Kj4mKyrx4aTER05u2tnBhndEkkSm0Bi+ww04XEM6ERhf11Se0twXaVZqRqjvN8XKHrfK6a69WZpEU8oc37rxDzOw3932xg45ByJ1UeJyIUG9fOucyfQXx0YRi8PuH6XKNUcAjfvKgLld5yloIs58goKusK4UFrvET8bTUxI5pIpRrfy+WrwgW6jWCv325MC5juYof6GXGjU4n9+BLrVQNx5yxJ0pN0fD6We3ZleT6wn4pjMfexrQq3psf8rYEoegnbApuM36ytr1fhlah05/vf3cKB9UlSVQHAX2ypoKcwXxYji7cwifLl9dS75/6l8hJnG/lOFoZBB0D0S3SygYdlKc1/dLNVNrqVkDgbkpsozlyOQTsm1+VaiSDa4m65/zqseajjhN7dXIkEDJ75g9MWNmxbt6VzreucdQUqhH3hv+b/fYcFRmzv1Z6cTu3yoX++aTjV034j/5MOTVMTfK3M1Ps79PgyUhZkPUfA/RrUBXpLZ2/H9iBCLISKmtSi3mseIELYfyIBAc/UXjI9SmDGCQcFwAfRqkJVRpr9JnGRZrzJBDw5sVKRb9rmMjILEH7OJo2P/zUtoCs7SDs9/EJGnxeSX7mOlK/IYnBg+L0vWCO1aXoNO3tl2kDJ8hd+psNWtt2xj2UO7DVAKx+wwrg5D7rDDxNeznbATbnOkbwP2uo6LmwqVnKRLIhjSbhRW2cwbNZGQkuLhZUS2jJL/DluPnk1m04NBToW5VCbmRMg9OEGeuXQmMw5hVkjhovKEVxxDaUMzgbr9sgYAPlWkDB3EZBtTlH+h9BDZnH2reg6ivLHJ3cBpla4qNVOVg0NQKTdk/Ck12olQxQF8Koo8awrCgInaGXDVEh4d5xrxyZf0tRwo8huo0MpnWQYAkZ6ENP+JMHIGsJeDorMN9ozt6cdwYjoGZqEYmpTI5hcCxFDnPRkzGmkhsJlULfnOBKY+XcNrd74Y7NbBAVULcnHOgCC4ceqn36P+jw1UNUNhOFkJfC74qJGvE7V8KY4mfPyBQLJwE0XlrgioyjMoTxrScjPppL7RnEE6W5P7gPcTn55qIN/9BlCapIDDzah1I1EmuIO8XN9UtH2eKLnOxU1NjUlq9Qvx/LJlRXGMQBvqfOm53sKlyBH6zSvHWNWNZIhCjpkoUvFWfvoMwwqRUHU6kbmLcApJIBVUy1A8sKXd4BdHvep/4zaNaN6oIgvCiCMgDb9va+7j4Nk21SYUA1lzkPKeaNmNdgwL2Dj4fnbABdwLwRcTNJcpTgnKKvNKTf8+gM64fjk/Swnss4zvUY9F7PBy1RQQxjhRHmYVeEGH5DaDFixwsy+5+B2QYkTTbX7U7xN67jXwajByxK2zWcVpF6Ccx5R4E2DYrKm+ZH2LgpWcIHT8cMD2Ft22hMIw+fJW+xcuPjkI1E5ShrK8rJh1AgjEaA4n7WQGKJ3xN3XbTL6MnJnnZyUafZnF4tRx+8HVPqFkZXkxEzN2jG/w6f0L/cl3xzpQA+kSsOi1D9Wpj8OEAKJv2cWap3Ou98/vBVk7POoVAimKoXZ1+ykyv7M0Z1SzC25ZduJmXyP005kdO6Tt4MumdIHk/sTiaHVLLnYrW0WZezioVmWETFLcIs3bJDtHNuH+jyPere29xP7kf+zyUF5uIxtpYBN/kmR5FaQZEK3Ptg2jviwPB+mh6c+HQEDLxbz2oX5uU0HqQD06b2rrKRWuHGZOE9goYdDJ5M5Ymp46fpXfTCeqfEcowohqJsZooa+5DqI5gPgjAvJCcw775vBs5xoej/IfjNRBm1YKDNHurhemgyiq4gKrPxNCKtX7wvLu2d0zV/9xcWiBEv+PT1B0E52456kyp7okra+6P3daN2+aFsO2zi9SKTf0NfZTicajZL99BeNyxmPKZY=
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 12:44:40.819 UTC
+║ Method    : GET
+║ Path      : /api/Authentication/validate-and-refresh-token
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua-mobile: ?0
+      X-Encrypted-Request: true
+      X-Encrypt-Request: true
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 12:44:40.820 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 13:12:55.562 UTC
+║ Method    : POST
+║ Path      : /notificationHub/negotiate?negotiateVersion=1
+║ Headers   :
+      Accept: */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Cache-Control: max-age=0
+      Cookie: .AspNetCore.Antiforgery.eOAV8o957h0=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMN1qkQpL8foZPmb2wawoFpKDc69MN4Qz8eys3nrYkNykySnL5wTeYdhOqfm0dGA5AnHKQoSupSO30u0KKvWjH46-EB_RqTDJEBnqim6D98Zo0XQgrNON5aQAxBKDGJNmw; RefreshToken=8jlmSGZ4vxlb21K%2FnerBxAnWGdof7yZX2piO6UpcG37yH%2FruGJAgFSMNpw9WrtV6Yv8EoAlgUrseMN3MdUV46g%3D%3D; .AspNetCore.Antiforgery.8remPe1Mz7M=CfDJ8FhaLL3_Lc1IoWtd0OfoAgMzDxyyNqnhMxS8lFHEQns1YQeMduwdsfW7iafUOmdYeaGA3SdIyodEA8tXRBaUYO6RMlVuTHAQd1bDhQdr5mnj-JfpDbn9Wm62V1ul14UYV5nnnThc2eGy_OOkeserdco
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 0
+      sec-ch-ua-platform: "Windows"
+      X-Requested-With: XMLHttpRequest
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      X-SignalR-User-Agent: Microsoft SignalR/9.0 (9.0.6; Unknown OS; Browser; Unknown Runtime Version)
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 13:12:55.567 UTC
+║ StatusCode : 400
+║ Headers    :
+      Content-Type: application/json; charset=utf-8
+║ Body       :
+{"error":"MissingDeviceFingerprint","message":"Device fingerprint header is required."}
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 13:12:56.195 UTC
+║ Method    : GET
+║ Path      : /api/notifications
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 13:12:56.197 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 13:12:56.298 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 13:12:56.299 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 13:12:56.412 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 13:12:56.415 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 13:12:56.561 UTC
+║ Method    : GET
+║ Path      : /api/budget/summary?userId=uttam002&includeCategories=true&includeSummary=true&timestamp=2025-08-19%2013:11:17
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 13:12:56.563 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 13:13:23.493 UTC
+║ Method    : GET
+║ Path      : /api/notifications
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP RESPONSE LOG]                   ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp  : 2025-08-21 13:13:23.496 UTC
+║ StatusCode : 404
+║ Headers    :
+
+║ Body       :
+[no body]
+╚═══════════════════════════════════════════════════════╝
+
+╔═══════════════════════════════════════════════════════╗
+║                 [HTTP REQUEST LOG]                    ║
+╠═══════════════════════════════════════════════════════╣
+║ Timestamp : 2025-08-21 13:13:26.884 UTC
+║ Method    : PATCH
+║ Path      : /api/notifications/mark-all-read
+║ Headers   :
+      Accept: application/json, text/plain, */*
+      Connection: keep-alive
+      Host: localhost:5028
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+      Accept-Encoding: gzip, deflate, br, zstd
+      Accept-Language: en-US,en;q=0.9
+      Content-Type: application/json
+      Origin: http://localhost:4200
+      Referer: http://localhost:4200/
+      Content-Length: 2
+      sec-ch-ua-platform: "Windows"
+      X-Device-Fingerprint: 4d1bac20b99088f6e35f6c9f3f26d06b
+      sec-ch-ua: "Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+      sec-ch-ua-mobile: ?0
+      Sec-Fetch-Site: same-site
+      Sec-Fetch-Mode: cors
+      Sec-Fetch-Dest: empty
+║ Body      :
+{}
+╚═══════════════════════════════════════════════════════╝
+

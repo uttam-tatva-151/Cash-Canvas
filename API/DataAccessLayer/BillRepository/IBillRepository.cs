@@ -1,5 +1,6 @@
 using CashCanvas.Core.Beans;
 using CashCanvas.Core.Entities;
+using CashCanvas.Data.Models;
 
 namespace CashCanvas.Data.BillRepository;
 

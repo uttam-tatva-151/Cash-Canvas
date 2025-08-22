@@ -11,8 +11,6 @@ public interface ITransactionService
     Task<byte[]> ExportTransactionsToCsv(Guid userId);
 
     Task<byte[]> ExportTransactionsToExcel(Guid userId);
-
-    Task<List<CategoryDTO>> GetCategoryListAsync(Guid userId);
     Task<TransactionDTO> GetTransactionByIdAsync(Guid id);
     Task<List<TransactionDTO>> GetTransactionListAsync(Guid userId);
     Task<ResponseResult<bool>> UpdateTransactionAsync(TransactionDTO transaction);

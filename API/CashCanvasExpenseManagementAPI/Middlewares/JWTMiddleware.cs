@@ -21,6 +21,19 @@ namespace CashCanvas.WebApi.Middlewares
                 IJWTService jwtService = context.RequestServices.GetRequiredService<IJWTService>();
                 string token = context.Request.Headers["Authorization"].FirstOrDefault()?.Replace("Bearer ", "") ?? string.Empty;
                 string refreshToken = context.Request.Headers["X-Refresh-Token"].FirstOrDefault() ?? string.Empty;
+                string fingerprint = context.Request.Headers["X-Device-Fingerprint"].FirstOrDefault() ?? string.Empty;
+
+                // Check for fingerprint (you can make it required for sensitive APIs)
+                if (string.IsNullOrWhiteSpace(fingerprint))
+                {
+                    context.Response.StatusCode = StatusCodes.Status400BadRequest;
+                    await context.Response.WriteAsJsonAsync(new
+                    {
+                        error = "MissingDeviceFingerprint",
+                        message = "Device fingerprint header is required."
+                    });
+                    return;
+                }
 
                 if (!string.IsNullOrEmpty(token))
                 {
@@ -29,10 +42,10 @@ namespace CashCanvas.WebApi.Middlewares
                 }
                 else if (!string.IsNullOrEmpty(refreshToken))
                 {
-                    bool isRefreshTokenValid = await jwtService.ValidateRefreshTokenAsync(refreshToken);
+                    bool isRefreshTokenValid = await jwtService.ValidateRefreshTokenAsync(refreshToken, fingerprint);
                     if (isRefreshTokenValid)
                     {
-                        string newAccessToken = await jwtService.ValidateRefreshTokenAndGenerateAccessTokenAsync(refreshToken);
+                        string newAccessToken = await jwtService.ValidateRefreshTokenAndGenerateAccessTokenAsync(refreshToken, fingerprint);
 
                         if (!string.IsNullOrEmpty(refreshToken) && !string.IsNullOrEmpty(newAccessToken))
                         {

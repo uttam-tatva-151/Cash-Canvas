@@ -1,46 +1,31 @@
-using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
+using System;
+using System.Collections.Generic;
+using CashCanvas.Core.Entities;
 
-namespace CashCanvas.Core.Entities
+namespace CashCanvas.Data.Models
 {
-    /// <summary>
-    /// Stores refresh tokens for JWT authentication, enabling secure session management, token rotation, auditing, and device-level tracking.
-    /// </summary>
-    [Table("RefreshTokens")]
-    public class RefreshToken
+    public partial class RefreshToken
     {
-        [Key]
-        public Guid TokenId { get; set; } // PK, DB-generated
+        public Guid TokenId { get; set; }
 
-        [Required]
-        public Guid UserId { get; set; } // FK to User
+        public DateTime CreatedAt { get; set; }
 
-        [Required]
-        [StringLength(256)]
-        public string Token { get; set; } = null!;// Secure, random string
+        public string CreatedByIp { get; set; } = null!;
 
-        [Required]
-        public DateTime ExpirationTime { get; set; } // Expiry timestamp
+        public DateTime ExpirationTime { get; set; }
 
-        [Required]
-        public DateTime CreatedAt { get; set; } // Creation timestamp
+        public bool IsActive { get; set; }
 
-        [Required]
-        [StringLength(50)]
-        public string CreatedByIp { get; set; } = null!;// IP at creation
+        public bool IsRevoked { get; set; }
 
-        [Required]
-        public bool IsRevoked { get; set; } = false; // Revocation status
+        public DateTime? RevokedAt { get; set; }
 
-        public DateTime? RevokedAt { get; set; } // When revoked
+        public string? RevokedByIp { get; set; }
 
-        [StringLength(50)]
-        public string? RevokedByIp { get; set; } // IP at revocation
+        public string Token { get; set; } = null!;
 
-        [Required]
-        public bool IsActive { get; set; } = true; // Is current/valid
+        public Guid UserId { get; set; }
 
-        [ForeignKey(nameof(UserId))]
         public virtual User User { get; set; } = null!;
     }
 }

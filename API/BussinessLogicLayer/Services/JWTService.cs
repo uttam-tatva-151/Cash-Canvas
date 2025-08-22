@@ -32,59 +32,81 @@ public class JWTService(IOptions<JwtConfig> jwtConfig, IUnitOfWork unitOfWork) :
 
         if (string.IsNullOrWhiteSpace(_jwtConfig.Key))
             throw new InvalidOperationException(MessageHelper.GetErrorMessage(OperationType.NotFound, Constants.JWT_KEY));
+        if (_jwtConfig.EncryptingCredentialsKey == null || _jwtConfig.EncryptingCredentialsKey.Length == 0)
+            throw new InvalidOperationException(Constants.JWE_KEY_NOT_SET);
 
-        SymmetricSecurityKey securityKey = new(Encoding.UTF8.GetBytes(_jwtConfig.Key ?? string.Empty));
-        SigningCredentials credentials = new(securityKey, SecurityAlgorithms.HmacSha256);
+        // Signing key and credentials
+        SymmetricSecurityKey securityKey = new(Encoding.UTF8.GetBytes(_jwtConfig.Key));
+        SigningCredentials signingCredentials = new(securityKey, SecurityAlgorithms.HmacSha256);
 
+        // Encrypting key and credentials (for JWE)
+        byte[] keyBytes = Convert.FromBase64String(_jwtConfig.EncryptingCredentialsKey);
+        if (keyBytes.Length != 32)
+            throw new InvalidOperationException("EncryptingCredentialsKey must be a base64-encoded 32-byte (256-bit) key.");
+        SymmetricSecurityKey encryptKey = new SymmetricSecurityKey(keyBytes);
+        EncryptingCredentials encryptingCredentials = new(
+            encryptKey,
+            SecurityAlgorithms.Aes256KW,
+            SecurityAlgorithms.Aes128CbcHmacSha256
+        );
+
+        // Claims
         List<Claim> claims =
         [
             new Claim(JwtRegisteredClaimNames.Sub, tokenMetaData.UserId.ToString()),
-            new Claim(JwtRegisteredClaimNames.Email, tokenMetaData.Email ?? ""),
-            new Claim("purpose", tokenMetaData.Purpose),
-            new Claim(JwtRegisteredClaimNames.Iat, DateTimeOffset.Now.ToUnixTimeSeconds().ToString(), ClaimValueTypes.Integer64),
-            new Claim(JwtRegisteredClaimNames.Jti, Guid.NewGuid().ToString())
+        new Claim(JwtRegisteredClaimNames.Email, tokenMetaData.Email ?? ""),
+        new Claim("purpose", tokenMetaData.Purpose),
+        new Claim("Fingerprint", tokenMetaData.Fingerprint),
+        new Claim(JwtRegisteredClaimNames.Iat, DateTimeOffset.UtcNow.ToUnixTimeSeconds().ToString(), ClaimValueTypes.Integer64),
+        new Claim(JwtRegisteredClaimNames.Jti, Guid.NewGuid().ToString())
         ];
 
-        // Add additional custom claims
+        // Add additional custom claims, avoiding reserved ones
         if (tokenMetaData.AdditionalClaims != null)
         {
             foreach (KeyValuePair<string, string> pair in tokenMetaData.AdditionalClaims)
             {
-                // Prevent overriding reserved claims
                 if (pair.Key != JwtRegisteredClaimNames.Sub &&
                     pair.Key != JwtRegisteredClaimNames.Email &&
                     pair.Key != "purpose" &&
                     pair.Key != JwtRegisteredClaimNames.Iat &&
-                    pair.Key != JwtRegisteredClaimNames.Jti)
+                    pair.Key != JwtRegisteredClaimNames.Jti &&
+                    pair.Key != "Fingerprint")
                 {
                     claims.Add(new Claim(pair.Key, pair.Value));
                 }
             }
         }
 
-        DateTime notBefore = tokenMetaData.NotBefore ?? DateTime.Now;
+        DateTime notBefore = tokenMetaData.NotBefore ?? DateTime.UtcNow;
 
-        JwtSecurityToken tokenDescriptor = new(
-            issuer: tokenMetaData.Issuer ?? _jwtConfig.Issuer,
-            audience: tokenMetaData.Audience ?? _jwtConfig.Audience,
-            claims: claims,
-            notBefore: notBefore,
-            expires: notBefore.Add(tokenMetaData.Expiry),
-            signingCredentials: credentials
-        );
+        // Compose the token descriptor for JWE (encrypted JWT)
+        SecurityTokenDescriptor tokenDescriptor = new()
+        {
+            Subject = new ClaimsIdentity(claims),
+            NotBefore = notBefore,
+            Expires = notBefore.Add(tokenMetaData.Expiry),
+            Issuer = tokenMetaData.Issuer ?? _jwtConfig.Issuer,
+            Audience = tokenMetaData.Audience ?? _jwtConfig.Audience,
+            SigningCredentials = signingCredentials,
+            EncryptingCredentials = encryptingCredentials // <--- This is the key change for encrypted claims!
+        };
 
-        string token;
+        JwtSecurityTokenHandler handler = new();
+
+        SecurityToken token;
         try
         {
-            token = new JwtSecurityTokenHandler().WriteToken(tokenDescriptor);
+            token = handler.CreateToken(tokenDescriptor);
         }
         catch (Exception ex)
         {
             throw new InvalidOperationException("Failed to generate JWT token.", ex);
         }
 
-        return token;
+        return handler.WriteToken(token);
     }
+
     /// <summary>
     /// Generates a JWT access token for the specified user.
     /// </summary>
@@ -105,6 +127,7 @@ public class JWTService(IOptions<JwtConfig> jwtConfig, IUnitOfWork unitOfWork) :
                 new Claim(ClaimTypes.Name, user.UserName.Trim()),
                 new Claim(ClaimTypes.Email, user.UserEmail.Trim()),
                 new Claim("AccountCreatedOn", createdAt),
+
                 new Claim(JwtRegisteredClaimNames.Jti, Guid.NewGuid().ToString())
             ];
 
@@ -221,7 +244,7 @@ public class JWTService(IOptions<JwtConfig> jwtConfig, IUnitOfWork unitOfWork) :
     /// <exception cref="ArgumentException">Thrown if the refresh token is null or empty.</exception>
     /// <exception cref="UnauthorizedAccessException">Thrown if the refresh token is invalid or the user is not found.</exception>
     /// <exception cref="InvalidOperationException">Thrown if access token generation fails.</exception>
-    public async Task<string> ValidateRefreshTokenAndGenerateAccessTokenAsync(string refreshToken)
+    public async Task<string> ValidateRefreshTokenAndGenerateAccessTokenAsync(string refreshToken, string fingerprint)
     {
         if (string.IsNullOrWhiteSpace(refreshToken))
             throw new ArgumentException("Refresh token cannot be null or empty.", nameof(refreshToken));
@@ -267,7 +290,7 @@ public class JWTService(IOptions<JwtConfig> jwtConfig, IUnitOfWork unitOfWork) :
     /// </summary>
     /// <param name="refreshToken">The JWT refresh token to validate.</param>
     /// <returns>True if the refresh token is valid; otherwise, false.</returns>
-    public Task<bool> ValidateRefreshTokenAsync(string refreshToken)
+    public Task<bool> ValidateRefreshTokenAsync(string refreshToken, string fingerprint)
     {
         if (string.IsNullOrWhiteSpace(refreshToken))
             return Task.FromResult(false);

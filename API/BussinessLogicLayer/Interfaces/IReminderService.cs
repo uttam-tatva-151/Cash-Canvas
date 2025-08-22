@@ -1,5 +1,13 @@
-namespace CashCanvas.Services.Interfaces;
+using CashCanvas.Core.Beans;
+using System;
+using System.Threading.Tasks;
 
-public interface IReminderService
+namespace CashCanvas.Services.Interfaces
 {
+    public interface IReminderService
+    {
+        Task<ResponseResult<bool>> SetReminderAsync(Guid billId, int days, Guid userId);
+        Task<ResponseResult<bool>> UpdateRemindersForBillAsync(Guid billId, int daysDelta);
+        Task<ResponseResult<bool>> DeleteRemindersForBillAsync(Guid billId);
+    }
 }

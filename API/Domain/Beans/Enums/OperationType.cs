@@ -1,10 +1,12 @@
-namespace CashCanvas.Core.Beans.Enums;
-
-public enum OperationType
+namespace CashCanvas.Core.Beans.Enums
 {
-    Read,
-    Add,
-    Update,
-    Delete,
-    NotFound
+    public enum OperationType
+    {
+        Read,
+        Add,
+        Update,
+        Delete,
+        NotFound
+    }
 }
+
